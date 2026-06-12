@@ -1,0 +1,32 @@
+/* Style du cours de la page  */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/*Style des titres h1 */
+h1 {
+    color: #b05b5c;
+    font-size: 36px;
+    text-align: center;
+}
+
+
+/* Style des paragraphes */
+p {
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.6;
+
+}
+.important {
+    color: #b05b5c;
+    font-weight: bold;
+    border-left: 4px solid #b05b5c;
+    padding-left: 10px;
+}
+img { max-width: 100%;
+border-radius: 8px; }

@@ -1,0 +1,46 @@
+/* Fond et police génèrale */
+body {
+    background-color: F2EBDF;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+
+/* Conteneur principal */
+.conteneur {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+
+/*Titre principal */
+h1 {
+    color: #b05b5c;
+    text-align: center;
+    font-size: 32px;
+}
+
+
+/*Paragraphes */
+p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* Les liens */
+a {
+    color: #be7c7b;
+    text-decoration: none;
+}
+
+
+
+a:hover {
+    text-decoration: underline;
+}
